@@ -25,4 +25,6 @@ streamlit==1.59.2
 
 # Utilities
 tqdm
-faiss-cpu
+
+faiss-cpu==1.8.0
+
