@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-intelligent-hiring-system"
+version = "1.0.0"
+description = "AI-Powered Intelligent Hiring System"
+authors = [
+    {name = "Ritesh"}
+]
+requires-python = ">=3.12.10"
+
+[tool.setuptools]
+packages = [
+    "models",
+    "preprocessing",
+    "services",
+    "training",
+    "tests",
+    "utils"
+]
