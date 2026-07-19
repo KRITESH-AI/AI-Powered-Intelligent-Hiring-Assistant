@@ -11,9 +11,6 @@ The application evaluates resumes against job descriptions, calculates ATS score
 **🔗 Streamlit App:**  
 https://ai-powered-intelligent-hiring-assistant-awqjvpeyxspn7qn4jovxb4.streamlit.app/
 
-**💻 GitHub Repository:**  
-https://github.com/KRITESH-AI/AI-Powered-Intelligent-Hiring-Assistant
-
 ---
 
 ## ⭐ Project Highlights
