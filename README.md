@@ -6,13 +6,6 @@ The application evaluates resumes against job descriptions, calculates ATS score
 
 ---
 
-## 🌐 Live Demo
-
-**🔗 Streamlit App:**  
-https://ai-powered-intelligent-hiring-assistant-awqjvpeyxspn7qn4jovxb4.streamlit.app/
-
----
-
 ## ⭐ Project Highlights
 
 - 📄 Resume Parsing from PDF
